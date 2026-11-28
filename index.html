@@ -1,0 +1,27 @@
+<!doctype html>
+<html lang="uk">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>ANTON CARGO</title>
+<meta name="robots" content="noindex">
+<link rel="alternate" hreflang="uk" href="https://softdsk-n8n.github.io/antoncargo.github.io/uk/">
+<link rel="alternate" hreflang="ru" href="https://softdsk-n8n.github.io/antoncargo.github.io/ru/">
+<link rel="alternate" hreflang="x-default" href="https://softdsk-n8n.github.io/antoncargo.github.io/uk/">
+<meta http-equiv="refresh" content="1;url=uk/">
+<script>
+(function () {
+  var target = 'uk/';
+  try {
+    var saved = localStorage.getItem('antoncargo.locale');
+    if (saved === 'ru' || saved === 'uk') target = saved + '/';
+    else if ((navigator.language || '').toLowerCase().indexOf('ru') === 0) target = 'ru/';
+  } catch (e) {}
+  location.replace(target);
+})();
+</script>
+</head>
+<body>
+<p style="font-family:sans-serif"><a href="uk/">UA — Вантажні перевезення</a> · <a href="ru/">RU — Грузоперевозки</a></p>
+</body>
+</html>
