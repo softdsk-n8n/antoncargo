@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://softdsk-n8n.github.io/antoncargo.github.io/sitemap.xml
+Sitemap: https://softdsk-n8n.github.io/antoncargo/sitemap.xml
